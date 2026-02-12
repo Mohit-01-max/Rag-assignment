@@ -1,0 +1,40 @@
+# RAG System Requirements
+
+# Core RAG Framework
+langchain==0.1.0
+langchain-community==0.1.0
+
+# Embeddings
+sentence-transformers==2.2.2
+
+# Vector Database
+faiss-cpu==1.7.4
+# For GPU support, use: faiss-gpu==1.7.4
+
+# Document Loaders
+pypdf==3.17.4
+python-docx==1.1.0
+unstructured==0.11.0
+
+# LLM (choose one or multiple)
+openai==1.10.0
+# anthropic==0.8.0  # For Claude API
+# huggingface-hub==0.20.0  # For open-source models
+
+# Web Interface (Optional)
+streamlit==1.29.0
+gradio==4.12.0
+
+# Utilities
+python-dotenv==1.0.0
+tiktoken==0.5.2
+
+# Development
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.27.1
+
+# Optional: Advanced features
+# rank-bm25==0.2.2  # For hybrid search
+# chromadb==0.4.18  # Alternative vector DB
+# pinecone-client==3.0.0  # Cloud vector DB
